@@ -24,6 +24,61 @@ allow = [
   "BSL-1.0",
 ]
 
+
+[[licenses.clarify]]
+crate = "perseus"
+expression = "LicenseRef-MITNC-1.0"
+license-files = [{ path = "../LICENSE", hash = 0x3465842c }]
+
+[[licenses.exceptions]]
+allow = ["LicenseRef-MITNC-1.0"]
+crate = "perseus"
+
+[[licenses.clarify]]
+crate = "perseus-cli"
+expression = "LicenseRef-MITNC-1.0"
+license-files = [{ path = "../../LICENSE", hash = 0x3465842c }]
+
+[[licenses.exceptions]]
+allow = ["LicenseRef-MITNC-1.0"]
+crate = "perseus-cli"
+
+[[licenses.clarify]]
+crate = "perseus-core"
+expression = "LicenseRef-MITNC-1.0"
+license-files = [{ path = "../../LICENSE", hash = 0x3465842c }]
+
+[[licenses.exceptions]]
+allow = ["LicenseRef-MITNC-1.0"]
+crate = "perseus-core"
+
+[[licenses.clarify]]
+crate = "perseus-vercel"
+expression = "LicenseRef-MITNC-1.0"
+license-files = [{ path = "../LICENSE", hash = 0x3465842c }]
+
+[[licenses.exceptions]]
+allow = ["LicenseRef-MITNC-1.0"]
+crate = "perseus-vercel"
+
+[[licenses.clarify]]
+crate = "perseus-web"
+expression = "LicenseRef-MITNC-1.0"
+license-files = [{ path = "../../LICENSE", hash = 0x3465842c }]
+
+[[licenses.exceptions]]
+allow = ["LicenseRef-MITNC-1.0"]
+crate = "perseus-web"
+
+[[licenses.clarify]]
+crate = "xtask"
+expression = "LicenseRef-MITNC-1.0"
+license-files = [{ path = "../LICENSE", hash = 0x3465842c }]
+
+[[licenses.exceptions]]
+allow = ["LicenseRef-MITNC-1.0"]
+crate = "xtask"
+
 [bans]
 multiple-versions = "allow"
 wildcards = "deny"

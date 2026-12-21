@@ -14,7 +14,7 @@
   <a href="https://scorecard.dev/viewer/?uri=github.com/Isllanrx/Perseus"><img src="https://api.scorecard.dev/projects/github.com/Isllanrx/Perseus/badge" alt="OpenSSF Scorecard"></a>
   <a href="https://github.com/Isllanrx/Perseus/releases/latest"><img src="https://img.shields.io/github/v/release/Isllanrx/Perseus?include_prereleases&sort=semver" alt="Release"></a>
   <img src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20x64-0078D4" alt="Platform">
-  <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT">
+  <a href="https://github.com/the-shop/mitnc/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="License: MITNC-1.0"></a>
 </p>
 
 <p align="center">
@@ -166,7 +166,7 @@ pwsh scripts/test-all.ps1            # every suite (-Sanity for a quick pass, -F
 Perseus is published **for educational purposes**: a study in building a downloader with sound engineering. It is
 not a commercial product.
 
-- The software is provided **"as is", without warranty of any kind**, under the MIT license, and **the author
+- The software is provided **"as is", without warranty of any kind**, under the MITNC-1.0 license, and **the author
   accepts no liability** for damage caused by its use, modification or redistribution.
 - Downloading SoundCloud content may violate the service's Terms of Use and the artists' rights. **Whether you use
   it is your decision, and so are the consequences.** Only download what you are entitled to keep.
@@ -176,7 +176,7 @@ not a commercial product.
 
 ## License
 
-[MIT](LICENSE). Built and maintained by **Isllan Toso** ([isllan.dev](https://isllan.dev/)). Powered by
+[MITNC-1.0](LICENSE). Built and maintained by **Isllan Toso** ([isllan.dev](https://isllan.dev/)). Powered by
 [Tauri](https://tauri.app/), [tokio](https://tokio.rs/), [reqwest](https://github.com/seanmonstar/reqwest),
 [lofty](https://github.com/Serial-ATA/lofty-rs), [m3u8-rs](https://github.com/rutgersc/m3u8-rs),
 [React](https://react.dev/) and [Vite](https://vite.dev/).
