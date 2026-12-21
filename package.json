@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "Perseus: app desktop (Tauri + React + Rust). Desenvolvido por Isllan Toso.",
   "author": "Isllan Toso",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "engines": {
     "node": ">=24"
   },

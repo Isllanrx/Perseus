@@ -3,6 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "description": "Interface do Perseus. Desenvolvido por Isllan Toso.",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "Isllan Toso",
   "type": "module",
   "engines": {
